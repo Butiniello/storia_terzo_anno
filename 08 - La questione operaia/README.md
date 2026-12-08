@@ -38,7 +38,7 @@ Fotografia di Friedrich Engels (1820-1895), filosofo e industriale tedesco, figl
 
 [![I simboli del Comunismo](05%20-%20I%20simboli%20del%20Comunismo.png)](05%20-%20I%20simboli%20del%20Comunismo.png)
 
-Emblema dell'Unione Sovietica, lo Stato comunista nato dopo la rivoluzione russa del 1917. Il martello rappresenta gli operai, la falce i contadini, la stella rossa il comunismo; il fondo rosso è da sempre il colore del movimento operaio. L'immagine è moderna, ma i simboli sono quelli usati dal movimento comunista.
+Il simbolo del comunismo: una stella rossa a cinque punte, e sotto di essa una falce e un martello incrociati. Il martello rappresenta gli operai dell'industria, la falce i contadini, la stella il comunismo e l'unione dei lavoratori. Insieme esprimono l'alleanza tra operai e contadini.
 
 ### Proletari di tutto il mondo unitevi
 
@@ -46,11 +46,11 @@ Emblema dell'Unione Sovietica, lo Stato comunista nato dopo la rivoluzione russa
 
 Illustrazione di fine Ottocento che riporta la frase finale del Manifesto del Partito Comunista, «Proletari di tutto il mondo, unitevi!» (qui in tedesco). Lavoratori di vari continenti, Europa, America, Africa, Asia e Australia, si tengono per mano attorno al globo. Sopra di loro un angelo e le parole libertà, uguaglianza, fratellanza.
 
-### Numero speciale Glühlichter 6.6.1904
+### Numero speciale Glühlichter 6.5.1904
 
-[![Numero speciale Glühlichter 6.6.1904](07%20-%20Numero%20speciale%20Gl%C3%BChlichter%206.6.1904.jpg)](07%20-%20Numero%20speciale%20Gl%C3%BChlichter%206.6.1904.jpg)
+[![Numero speciale Glühlichter 6.5.1904](07%20-%20Numero%20speciale%20Gl%C3%BChlichter%206.5.1904.jpg)](07%20-%20Numero%20speciale%20Gl%C3%BChlichter%206.5.1904.jpg)
 
-Copertina del numero speciale per il Primo Maggio della rivista satirica socialista viennese Neue Glühlichter (6 maggio 1904). Un operaio spezza le catene; la grande cifra 8 ricorda la richiesta della giornata lavorativa di otto ore («Achtstundentag») e, scritto sull'anello, il suffragio universale, uguale e diretto. Nel nome del file la data è 6.6.1904, ma sulla copertina c'è scritto 6 maggio.
+Copertina del numero speciale per il Primo Maggio della rivista satirica socialista viennese Neue Glühlichter (6 maggio 1904). Un operaio spezza le catene; la grande cifra 8 ricorda la richiesta della giornata lavorativa di otto ore («Achtstundentag») e, scritto sull'anello, il suffragio universale, uguale e diretto.
 
 ### Capitale e lavoro. La Speranza chiusa fuori (Rivista Punch 1843)
 
